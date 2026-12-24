@@ -1,7 +1,7 @@
 # Stalwart mail server (SMTP/IMAP/JMAP), official image pinned by digest, run as UID 10001 with a
 # read-only root filesystem. Data lives in MariaDB (chart `database`), nothing on local disk.
 # Update: new tag + digest (`docker buildx imagetools inspect stalwartlabs/stalwart:<tag>`).
-FROM docker.io/stalwartlabs/stalwart:v1.0.3@sha256:73c684a84c24f5b4206ec266a8deb8986fe44a9f623997e07f084388d943c8bd AS base
+FROM docker.io/stalwartlabs/stalwart:v1.3.1@sha256:da0483a0799aee8ceba5233e85c89ca7aff26ad07c4b14aeab4c56a2e37d402a AS base
 USER root
 # No file capabilities: with allowPrivilegeEscalation=false the binary would not start. The server
 # listens on unprivileged ports behind Traefik.
